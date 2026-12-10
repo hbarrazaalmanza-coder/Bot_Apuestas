@@ -1,19 +1,42 @@
 ﻿Partido;xG Local;xG Visit;Prob. Over 2.5;Nuestra Cuota;Cuota Casa;¿Hay Valor?
-RSB Berkane vs FAR Rabat;1,69;0,67;0,4198;2,38;2,3;❌ NO
-Lens vs FK Bodo - Glimt;1,86;1,44;0,6406;1,56;1,36;❌ NO
-Slovan Bratislava vs Shakhtar Donetsk;1,22;1,2;0,4355;2,3;1,57;❌ NO
-LASK Linz vs Fenerbahçe;1,92;1,61;0,6847;1,46;1,44;❌ NO
-Coca-Cola vs Olympic El Qanah;1,28;1,02;0,404;2,48;2,31;❌ NO
-CD Castellón vs SD Eibar;1,57;1,22;0,5282;1,89;1,66;❌ NO
-Liverpool vs Porto;2,09;1,27;0,6525;1,53;1,44;❌ NO
-Stuttgart vs Lille;1,69;1,03;0,5113;1,96;1,46;❌ NO
-PSV vs Atlético Madrid;1,61;1,37;0,5723;1,75;1,44;❌ NO
-Real Betis vs Como;1,93;1,7;0,7025;1,42;1,55;✅ SÍ (+8.9%)
-Universitario vs Alianza Lima;1,62;1,68;0,6406;1,56;2,4;✅ SÍ (+53.7%)
-Rayo Vallecano vs Athletic Club Bilbao;1,81;1,53;0,6485;1,54;2,09;✅ SÍ (+35.5%)
-FC Andorra vs RCD Mallorca;2,29;1,26;0,6883;1,45;1,96;✅ SÍ (+34.9%)
-Arsenal vs Real Madrid;2,19;2,26;0,8207;1,22;1,59;✅ SÍ (+30.5%)
-Borussia Dortmund vs Inter Milan;1,8;2,07;0,7422;1,35;1,4;✅ SÍ (+3.9%)
-Real Cartagena vs Envigado;1,66;1,38;0,5857;1,71;2,15;✅ SÍ (+25.9%)
-Zamalek vs Al Masry;1,24;1,6;0,54;1,85;2,06;✅ SÍ (+11.2%)
-Granada CF vs CD Tenerife;1,53;1,11;0,4916;2,03;2,25;✅ SÍ (+10.6%)
+Celje vs Olympiakos Piraeus;0,99;1,74;0,5137;1,95;1,65;❌ NO
+Saburtalo vs Red Star Belgrade;0,76;2,08;0,54;1,85;1,57;❌ NO
+KuPS vs CSKA Sofia;1,04;1,69;0,5137;1,95;1,69;❌ NO
+Levski Sofia vs Lillestrøm;0,96;1,36;0,4093;2,44;1,87;❌ NO
+Getafe CF vs Inter Club d'Escaldes;1,64;1,25;0,5517;1,81;1,66;❌ NO
+Lincoln Red Imps vs Midtjylland;0,96;1,75;0,5088;1,97;1,39;❌ NO
+Benfica vs OFI;2,29;0,93;0,6243;1,6;1,22;❌ NO
+Trabzonspor vs Jablonec;1,66;1,32;0,5723;1,75;1,5;❌ NO
+Jagiellonia Białystok vs Crystal Palace;1,26;1,48;0,5161;1,94;1,5;❌ NO
+Real Sociedad vs Torreense;1,55;0,97;0,4613;2,17;1,29;❌ NO
+FC Avan Academy vs NEC;1,22;1,81;0,5835;1,71;1,36;❌ NO
+Omonia Nicosia vs Celtic;1,32;1,53;0,5424;1,84;1,57;❌ NO
+AZ vs Sturm Graz;1,74;1,6;0,6485;1,54;1,47;❌ NO
+Thun vs KAA Gent;1,32;1,48;0,5305;1,88;1,66;❌ NO
+Hapoel Be'er Sheva vs Juventus;1,33;1,74;0,5923;1,69;1,38;❌ NO
+Hearts vs Borac Banja Luka;1,61;1,71;0,6446;1,55;1,5;❌ NO
+Egnatia Rrogozhinë vs Kauno Žalgiris;1,61;0,97;0,4765;2,1;1,79;❌ NO
+Bayer Leverkusen vs Beşiktaş;2,11;2,01;0,779;1,28;1,4;✅ SÍ (+9.1%)
+Brann vs Sporting Braga;1,63;1,71;0,6485;1,54;1,67;✅ SÍ (+8.3%)
+Olympique Marseille vs Celta de Vigo;1,32;1,74;0,5901;1,69;1,82;✅ SÍ (+7.4%)
+Alajuelense vs Deportivo Saprissa;1,74;2,0;0,7213;1,39;2,24;✅ SÍ (+61.6%)
+Lech Poznań vs Ferencváros;1,63;1,62;0,6304;1,59;1,68;✅ SÍ (+5.9%)
+Freiburg vs Panathinaikos;2,07;2,23;0,8026;1,25;1,8;✅ SÍ (+44.5%)
+Petrojet vs Pyramids FC;1,68;1,43;0,601;1,66;1,74;✅ SÍ (+4.6%)
+Olympique Lyonnais vs Union Saint-Gilloise;1,5;2,44;0,753;1,33;1,85;✅ SÍ (+39.3%)
+AC Milan vs Sunderland;1,4;2,21;0,699;1,43;1,9;✅ SÍ (+32.8%)
+Rennes vs Dinamo Zagreb;1,97;1,36;0,6466;1,55;1,6;✅ SÍ (+3.5%)
+Abu Qair Semad vs Smouha SC;1,29;1,22;0,4587;2,18;2,83;✅ SÍ (+29.8%)
+Brighton & Hove Albion vs Monaco;2,68;1,48;0,7844;1,27;1,61;✅ SÍ (+26.3%)
+Sint-Truiden vs Ajax;1,8;2,59;0,8137;1,23;1,5;✅ SÍ (+22.0%)
+Mjällby vs Paphos;1,72;1,48;0,6201;1,61;1,94;✅ SÍ (+20.3%)
+København vs Lugano;1,45;1,82;0,6345;1,58;1,62;✅ SÍ (+2.8%)
+AFC Bournemouth vs Viktoria Plzeň;1,89;2,06;0,7545;1,33;1,36;✅ SÍ (+2.6%)
+Salzburg vs Sparta Praha;1,76;1,75;0,681;1,47;1,5;✅ SÍ (+2.1%)
+AGF vs Twente;1,18;2,64;0,7343;1,36;1,61;✅ SÍ (+18.2%)
+Riga vs Atalanta;2,17;1,82;0,7604;1,32;1,53;✅ SÍ (+16.3%)
+Ghazl El Mehalla vs Al Ahly;1,29;1,48;0,5234;1,91;2,2;✅ SÍ (+15.1%)
+Hajduk Split vs Nordsjælland;1,59;1,7;0,6386;1,57;1,75;✅ SÍ (+11.7%)
+Asyut Petroleum vs Masr;1,17;1,41;0,4765;2,1;2,33;✅ SÍ (+11.0%)
+RSC Anderlecht vs Hoffenheim;1,55;2,01;0,6901;1,45;1,47;✅ SÍ (+1.4%)
+Kairat vs CS U Craiova;1,23;1,42;0,494;2,02;2,05;✅ SÍ (+1.3%)
